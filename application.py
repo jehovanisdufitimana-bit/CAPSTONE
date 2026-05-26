@@ -20,7 +20,7 @@ try:
     jah_path = os.path.join(BASE_DIR, "crop_model.joblib")  # your model file
     le_path = os.path.join(BASE_DIR, "label_encoder.joblib")         # your actual label encoder file
 
-    jah = joblib.load(model_path)
+    jah = joblib.load(jah_path)
     label_encoder = joblib.load(le_path)
 except FileNotFoundError as e:
     st.error(f"❌ Model file not found: {e}")
