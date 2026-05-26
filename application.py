@@ -41,7 +41,7 @@ rainfall = st.sidebar.number_input("Rainfall (mm)")
 if st.button("Predict Crop"):
     try:
         features = np.array([[N, P, K, temperature, humidity, ph, rainfall]])
-        prediction = model.predict(features)
+        prediction = jah.predict(features)
         crop_name = label_encoder.inverse_transform(prediction)[0]
         st.success(f"✅ Recommended Crop: **{crop_name}**")
     except Exception as e:
@@ -49,4 +49,4 @@ if st.button("Predict Crop"):
 
 # Footer / info
 st.markdown("---")
-st.markdown("** MY CAPSTONE PROJECT**.")
+st.markdown("MY CAPSTONE PROJECT.")
